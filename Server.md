@@ -1,5 +1,3 @@
-# Server
-
 ### server:Route(route, func, methods, authentication)
 Creates a new resource on the server. 
 If a path contains <>, then any alphanumeric combination can be a part of the path. For example path `/users/<user_id>/<page>` will be accessible at `/users/ab123/about_me`. `ab123` and `about_me` can be accessed by request:GetUrlArgs("user_id") and request:GetUrlArgs("page") respectively.
@@ -38,7 +36,7 @@ Returns default StatusResponses. Can be used for setting default page, or to mod
 
 ***
 
-## Note: all these files should be provided by the service you used to get an SSL certification. Generally speaking, you need only PrivateKey and Certificate to work. Using any of these functions will automatically enable (and force) SSL
+Note: all these files should be provided by the service you used to get an SSL certification. Generally speaking, you need only PrivateKey and Certificate to work. Using any of these functions will automatically enable (and force) SSL
 ### server:PrivateKey(filepath)
 Sets the SSL Private Key (absolute path). 
 ### server:Certificate(filepath)
