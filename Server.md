@@ -40,7 +40,7 @@ Stops the recording of the profiler
 
 ***
 
-### PrintProfiler(minimum)
+### server:PrintProfiler(minimum)
 Outputs the profiler results into console and returns it as a string
   * **minimum: integer** Any paths with less entries than this numbers will be ignored during printing. Useful to avoid cluttering
   * **returns: string**
