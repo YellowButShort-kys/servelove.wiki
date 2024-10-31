@@ -30,6 +30,23 @@ Sets the verbosity level
 
 ***
 
+### server:StartProfiler()
+Starts the profiler to measure the performance of your code
+
+***
+
+### server:DisableProfiler()
+Stops the recording of the profiler
+
+***
+
+### PrintProfiler(minimum)
+Outputs the profiler results into console and returns it as a string
+  * **minimum: integer** Any paths with less entries than this numbers will be ignored during printing. Useful to avoid cluttering
+  * **returns: string**
+
+***
+
 ### server:GetStatusResponses()
 Returns default StatusResponses. Can be used for setting default page, or to modify existing error page.
   * **returns: table**
